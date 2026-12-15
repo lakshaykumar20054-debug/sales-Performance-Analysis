@@ -1,5 +1,6 @@
 from pathlib import Path
 import csv
+from datetime import datetime
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment
 from openpyxl.chart import LineChart, BarChart, Reference
@@ -15,7 +16,7 @@ s=wb.active
 s.title='Sales Data'
 s.append(['Order Date','Order ID','Region','State','Channel','Category','Product','Units','Unit Price','Unit Cost','Revenue','Total Cost','Profit','Profit Margin','Payment'])
 for r,x in enumerate(data,2):
-    vals=[x['Order_Date'],x['Order_ID'],x['Region'],x['State'],x['Sales_Channel'],x['Category'],x['Product'],int(x['Units_Sold']),float(x['Unit_Price']),float(x['Unit_Cost'])]
+    vals=[datetime.strptime(x['Order_Date'],'%Y-%m-%d'),x['Order_ID'],x['Region'],x['State'],x['Sales_Channel'],x['Category'],x['Product'],int(x['Units_Sold']),float(x['Unit_Price']),float(x['Unit_Cost'])]
     for c,v in enumerate(vals,1): s.cell(r,c,v)
     s.cell(r,11,f'=H{r}*I{r}'); s.cell(r,12,f'=H{r}*J{r}'); s.cell(r,13,f'=K{r}-L{r}'); s.cell(r,14,f'=IFERROR(M{r}/K{r},0)'); s.cell(r,15,x['Payment_Mode'])
 n=s.max_row

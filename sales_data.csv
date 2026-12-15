@@ -1,0 +1,145 @@
+Order_Date,Order_ID,Region,State,Sales_Channel,Category,Product,Units_Sold,Unit_Price,Unit_Cost,Payment_Mode
+2025-01-01,ORD-1001,North,Delhi,Online,Electronics,Wireless Mouse,1,799,390,UPI
+2025-01-08,ORD-1002,South,Telangana,Distributor,Office Supplies,Notebook Pack,12,324,127,Cash
+2025-01-15,ORD-1003,West,Gujarat,Retail Store,Electronics,Headphones,5,2549,1344,Credit Card
+2025-01-22,ORD-1004,South,Karnataka,Online,Office Supplies,Printer Paper,16,524,245,Net Banking
+2025-01-29,ORD-1005,East,Odisha,Distributor,Furniture,Office Chair,10,5499,3462,Debit Card
+2025-02-08,ORD-1006,North,Haryana,Retail Store,Accessories,USB Hub,3,924,434,UPI
+2025-02-15,ORD-1007,East,West Bengal,Online,Furniture,Bookshelf,14,3349,1980,Cash
+2025-02-22,ORD-1008,West,Rajasthan,Distributor,Electronics,Keyboard,7,1374,662,Credit Card
+2025-03-01,ORD-1009,South,Tamil Nadu,Distributor,Office Supplies,Pen Set,1,199,94,Net Banking
+2025-03-08,ORD-1010,West,Maharashtra,Retail Store,Furniture,Office Chair,12,5524,3450,Debit Card
+2025-03-18,ORD-1011,North,Punjab,Online,Accessories,USB Hub,5,949,422,UPI
+2025-03-25,ORD-1012,East,Bihar,Distributor,Furniture,Bookshelf,16,3374,2004,Cash
+2025-04-01,ORD-1013,North,Haryana,Retail Store,Electronics,Keyboard,10,1299,650,Credit Card
+2025-04-08,ORD-1014,East,West Bengal,Online,Office Supplies,Pen Set,3,224,82,Net Banking
+2025-04-15,ORD-1015,West,Rajasthan,Distributor,Electronics,Smart Watch,14,4049,2274,Debit Card
+2025-04-25,ORD-1016,South,Tamil Nadu,Retail Store,Accessories,Laptop Bag,7,1274,560,UPI
+2025-05-02,ORD-1017,West,Maharashtra,Retail Store,Furniture,Study Desk,1,6999,4312,Cash
+2025-05-09,ORD-1018,North,Punjab,Online,Electronics,Wireless Mouse,12,824,414,Credit Card
+2025-05-16,ORD-1019,East,Bihar,Distributor,Office Supplies,Pen Set,5,249,70,Net Banking
+2025-05-23,ORD-1020,North,Delhi,Retail Store,Electronics,Smart Watch,16,4074,2262,Debit Card
+2025-06-02,ORD-1021,South,Telangana,Online,Accessories,Laptop Bag,10,1199,584,UPI
+2025-06-09,ORD-1022,West,Gujarat,Distributor,Furniture,Study Desk,3,7024,4300,Cash
+2025-06-16,ORD-1023,South,Karnataka,Retail Store,Electronics,Wireless Mouse,14,849,402,Credit Card
+2025-06-23,ORD-1024,East,Odisha,Online,Office Supplies,Notebook Pack,7,374,139,Net Banking
+2025-06-30,ORD-1025,North,Punjab,Online,Electronics,Headphones,1,2499,1320,Debit Card
+2025-07-10,ORD-1026,East,Bihar,Distributor,Office Supplies,Printer Paper,12,474,257,UPI
+2025-07-17,ORD-1027,North,Delhi,Retail Store,Furniture,Office Chair,5,5549,3474,Cash
+2025-07-24,ORD-1028,South,Telangana,Online,Electronics,Wireless Mouse,16,874,390,Credit Card
+2025-07-31,ORD-1029,West,Gujarat,Distributor,Office Supplies,Notebook Pack,10,299,127,Net Banking
+2025-08-07,ORD-1030,South,Karnataka,Retail Store,Electronics,Headphones,3,2524,1344,Debit Card
+2025-08-17,ORD-1031,East,Odisha,Online,Office Supplies,Printer Paper,14,499,245,UPI
+2025-08-24,ORD-1032,North,Haryana,Distributor,Furniture,Office Chair,7,5574,3462,Cash
+2025-08-31,ORD-1033,East,West Bengal,Distributor,Accessories,USB Hub,1,899,434,Credit Card
+2025-09-07,ORD-1034,West,Rajasthan,Retail Store,Furniture,Bookshelf,12,3324,1980,Net Banking
+2025-09-14,ORD-1035,South,Tamil Nadu,Online,Electronics,Keyboard,5,1349,662,Debit Card
+2025-09-24,ORD-1036,West,Maharashtra,Distributor,Office Supplies,Pen Set,16,274,94,UPI
+2025-10-01,ORD-1037,South,Karnataka,Retail Store,Furniture,Office Chair,10,5499,3450,Cash
+2025-10-08,ORD-1038,East,Odisha,Online,Accessories,USB Hub,3,924,422,Credit Card
+2025-10-15,ORD-1039,North,Haryana,Distributor,Furniture,Bookshelf,14,3349,2004,Net Banking
+2025-10-22,ORD-1040,East,West Bengal,Retail Store,Electronics,Keyboard,7,1374,650,Debit Card
+2025-11-01,ORD-1041,West,Rajasthan,Retail Store,Office Supplies,Pen Set,1,199,82,UPI
+2025-11-08,ORD-1042,South,Tamil Nadu,Online,Electronics,Smart Watch,12,4024,2274,Cash
+2025-11-15,ORD-1043,West,Maharashtra,Distributor,Accessories,Laptop Bag,5,1249,560,Credit Card
+2025-11-22,ORD-1044,North,Punjab,Retail Store,Furniture,Study Desk,16,7074,4312,Net Banking
+2025-11-29,ORD-1045,East,Bihar,Online,Electronics,Wireless Mouse,10,799,414,Debit Card
+2025-12-09,ORD-1046,North,Delhi,Distributor,Office Supplies,Pen Set,3,224,70,UPI
+2025-12-16,ORD-1047,South,Telangana,Retail Store,Electronics,Smart Watch,14,4049,2262,Cash
+2025-12-23,ORD-1048,West,Gujarat,Online,Accessories,Laptop Bag,7,1274,584,Credit Card
+2025-12-30,ORD-1049,South,Tamil Nadu,Online,Furniture,Study Desk,1,6999,4300,Net Banking
+2025-01-06,ORD-1050,West,Maharashtra,Distributor,Electronics,Wireless Mouse,12,824,402,Debit Card
+2025-01-16,ORD-1051,North,Punjab,Retail Store,Office Supplies,Notebook Pack,5,349,139,UPI
+2025-01-23,ORD-1052,East,Bihar,Online,Electronics,Headphones,16,2574,1320,Cash
+2025-01-30,ORD-1053,North,Delhi,Distributor,Office Supplies,Printer Paper,10,449,257,Credit Card
+2025-02-06,ORD-1054,South,Telangana,Retail Store,Furniture,Office Chair,3,5524,3474,Net Banking
+2025-02-13,ORD-1055,West,Gujarat,Online,Electronics,Wireless Mouse,14,849,390,Debit Card
+2025-02-23,ORD-1056,South,Karnataka,Distributor,Office Supplies,Notebook Pack,7,374,127,UPI
+2025-03-02,ORD-1057,East,Odisha,Distributor,Electronics,Headphones,1,2499,1344,Cash
+2025-03-09,ORD-1058,North,Haryana,Retail Store,Office Supplies,Printer Paper,12,474,245,Credit Card
+2025-03-16,ORD-1059,East,West Bengal,Online,Furniture,Office Chair,5,5549,3462,Net Banking
+2025-03-23,ORD-1060,West,Rajasthan,Distributor,Accessories,USB Hub,16,974,434,Debit Card
+2025-04-02,ORD-1061,South,Telangana,Retail Store,Furniture,Bookshelf,10,3299,1980,UPI
+2025-04-09,ORD-1062,West,Gujarat,Online,Electronics,Keyboard,3,1324,662,Cash
+2025-04-16,ORD-1063,South,Karnataka,Distributor,Office Supplies,Pen Set,14,249,94,Credit Card
+2025-04-23,ORD-1064,East,Odisha,Retail Store,Furniture,Office Chair,7,5574,3450,Net Banking
+2025-04-30,ORD-1065,North,Haryana,Retail Store,Accessories,USB Hub,1,899,422,Debit Card
+2025-05-10,ORD-1066,East,West Bengal,Online,Furniture,Bookshelf,12,3324,2004,UPI
+2025-05-17,ORD-1067,West,Rajasthan,Distributor,Electronics,Keyboard,5,1349,650,Cash
+2025-05-24,ORD-1068,South,Tamil Nadu,Retail Store,Office Supplies,Pen Set,16,274,82,Credit Card
+2025-05-31,ORD-1069,West,Maharashtra,Online,Electronics,Smart Watch,10,3999,2274,Net Banking
+2025-06-07,ORD-1070,North,Punjab,Distributor,Accessories,Laptop Bag,3,1224,560,Debit Card
+2025-06-17,ORD-1071,East,Bihar,Retail Store,Furniture,Study Desk,14,7049,4312,UPI
+2025-06-24,ORD-1072,North,Delhi,Online,Electronics,Wireless Mouse,7,874,414,Cash
+2025-07-01,ORD-1073,East,West Bengal,Online,Office Supplies,Pen Set,1,199,70,Credit Card
+2025-07-08,ORD-1074,West,Rajasthan,Distributor,Electronics,Smart Watch,12,4024,2262,Net Banking
+2025-07-15,ORD-1075,South,Tamil Nadu,Retail Store,Accessories,Laptop Bag,5,1249,584,Debit Card
+2025-07-25,ORD-1076,West,Maharashtra,Online,Furniture,Study Desk,16,7074,4300,UPI
+2025-08-01,ORD-1077,North,Punjab,Distributor,Electronics,Wireless Mouse,10,799,402,Cash
+2025-08-08,ORD-1078,East,Bihar,Retail Store,Office Supplies,Notebook Pack,3,324,139,Credit Card
+2025-08-15,ORD-1079,North,Delhi,Online,Electronics,Headphones,14,2549,1320,Net Banking
+2025-08-22,ORD-1080,South,Telangana,Distributor,Office Supplies,Printer Paper,7,524,257,Debit Card
+2025-09-01,ORD-1081,West,Gujarat,Distributor,Furniture,Office Chair,1,5499,3474,UPI
+2025-09-08,ORD-1082,South,Karnataka,Retail Store,Electronics,Wireless Mouse,12,824,390,Cash
+2025-09-15,ORD-1083,East,Odisha,Online,Office Supplies,Notebook Pack,5,349,127,Credit Card
+2025-09-22,ORD-1084,North,Haryana,Distributor,Electronics,Headphones,16,2574,1344,Net Banking
+2025-09-29,ORD-1085,East,Bihar,Retail Store,Office Supplies,Printer Paper,10,449,245,Debit Card
+2025-10-09,ORD-1086,North,Delhi,Online,Furniture,Office Chair,3,5524,3462,UPI
+2025-10-16,ORD-1087,South,Telangana,Distributor,Accessories,USB Hub,14,949,434,Cash
+2025-10-23,ORD-1088,West,Gujarat,Retail Store,Furniture,Bookshelf,7,3374,1980,Credit Card
+2025-10-30,ORD-1089,South,Karnataka,Retail Store,Electronics,Keyboard,1,1299,662,Net Banking
+2025-11-06,ORD-1090,East,Odisha,Online,Office Supplies,Pen Set,12,224,94,Debit Card
+2025-11-16,ORD-1091,North,Haryana,Distributor,Furniture,Office Chair,5,5549,3450,UPI
+2025-11-23,ORD-1092,East,West Bengal,Retail Store,Accessories,USB Hub,16,974,422,Cash
+2025-11-30,ORD-1093,West,Rajasthan,Online,Furniture,Bookshelf,10,3299,2004,Credit Card
+2025-12-07,ORD-1094,South,Tamil Nadu,Distributor,Electronics,Keyboard,3,1324,650,Net Banking
+2025-12-14,ORD-1095,West,Maharashtra,Retail Store,Office Supplies,Pen Set,14,249,82,Debit Card
+2025-12-24,ORD-1096,North,Punjab,Online,Electronics,Smart Watch,7,4074,2274,UPI
+2025-12-31,ORD-1097,East,Odisha,Online,Accessories,Laptop Bag,1,1199,560,Cash
+2025-01-07,ORD-1098,North,Haryana,Distributor,Furniture,Study Desk,12,7024,4312,Credit Card
+2025-01-14,ORD-1099,East,West Bengal,Retail Store,Electronics,Wireless Mouse,5,849,414,Net Banking
+2025-01-21,ORD-1100,West,Rajasthan,Online,Office Supplies,Pen Set,16,274,70,Debit Card
+2025-01-31,ORD-1101,South,Tamil Nadu,Distributor,Electronics,Smart Watch,10,3999,2262,UPI
+2025-02-07,ORD-1102,West,Maharashtra,Retail Store,Accessories,Laptop Bag,3,1224,584,Cash
+2025-02-14,ORD-1103,North,Punjab,Online,Furniture,Study Desk,14,7049,4300,Credit Card
+2025-02-21,ORD-1104,East,Bihar,Distributor,Electronics,Wireless Mouse,7,874,402,Net Banking
+2025-02-28,ORD-1105,North,Delhi,Distributor,Office Supplies,Notebook Pack,1,299,139,Debit Card
+2025-03-10,ORD-1106,South,Telangana,Retail Store,Electronics,Headphones,12,2524,1320,UPI
+2025-03-17,ORD-1107,West,Gujarat,Online,Office Supplies,Printer Paper,5,499,257,Cash
+2025-03-24,ORD-1108,South,Karnataka,Distributor,Furniture,Office Chair,16,5574,3474,Credit Card
+2025-03-31,ORD-1109,West,Maharashtra,Retail Store,Electronics,Wireless Mouse,10,799,390,Net Banking
+2025-04-07,ORD-1110,North,Punjab,Online,Office Supplies,Notebook Pack,3,324,127,Debit Card
+2025-04-17,ORD-1111,East,Bihar,Distributor,Electronics,Headphones,14,2549,1344,UPI
+2025-04-24,ORD-1112,North,Delhi,Retail Store,Office Supplies,Printer Paper,7,524,245,Cash
+2025-05-01,ORD-1113,South,Telangana,Retail Store,Furniture,Office Chair,1,5499,3462,Credit Card
+2025-05-08,ORD-1114,West,Gujarat,Online,Accessories,USB Hub,12,924,434,Net Banking
+2025-05-15,ORD-1115,South,Karnataka,Distributor,Furniture,Bookshelf,5,3349,1980,Debit Card
+2025-05-25,ORD-1116,East,Odisha,Retail Store,Electronics,Keyboard,16,1374,662,UPI
+2025-06-01,ORD-1117,North,Haryana,Online,Office Supplies,Pen Set,10,199,94,Cash
+2025-06-08,ORD-1118,East,West Bengal,Distributor,Furniture,Office Chair,3,5524,3450,Credit Card
+2025-06-15,ORD-1119,West,Rajasthan,Retail Store,Accessories,USB Hub,14,949,422,Net Banking
+2025-06-22,ORD-1120,South,Tamil Nadu,Online,Furniture,Bookshelf,7,3374,2004,Debit Card
+2025-07-02,ORD-1121,West,Gujarat,Online,Electronics,Keyboard,1,1299,650,UPI
+2025-07-09,ORD-1122,South,Karnataka,Distributor,Office Supplies,Pen Set,12,224,82,Cash
+2025-07-16,ORD-1123,East,Odisha,Retail Store,Electronics,Smart Watch,5,4049,2274,Credit Card
+2025-07-23,ORD-1124,North,Haryana,Online,Accessories,Laptop Bag,16,1274,560,Net Banking
+2025-07-30,ORD-1125,East,West Bengal,Distributor,Furniture,Study Desk,10,6999,4312,Debit Card
+2025-08-09,ORD-1126,West,Rajasthan,Retail Store,Electronics,Wireless Mouse,3,824,414,UPI
+2025-08-16,ORD-1127,South,Tamil Nadu,Online,Office Supplies,Pen Set,14,249,70,Cash
+2025-08-23,ORD-1128,West,Maharashtra,Distributor,Electronics,Smart Watch,7,4074,2262,Credit Card
+2025-08-30,ORD-1129,North,Punjab,Distributor,Accessories,Laptop Bag,1,1199,584,Net Banking
+2025-09-06,ORD-1130,East,Bihar,Retail Store,Furniture,Study Desk,12,7024,4300,Debit Card
+2025-09-16,ORD-1131,North,Delhi,Online,Electronics,Wireless Mouse,5,849,402,UPI
+2025-09-23,ORD-1132,South,Telangana,Distributor,Office Supplies,Notebook Pack,16,374,139,Cash
+2025-09-30,ORD-1133,West,Rajasthan,Retail Store,Electronics,Headphones,10,2499,1320,Credit Card
+2025-10-07,ORD-1134,South,Tamil Nadu,Online,Office Supplies,Printer Paper,3,474,257,Net Banking
+2025-10-14,ORD-1135,West,Maharashtra,Distributor,Furniture,Office Chair,14,5549,3474,Debit Card
+2025-10-24,ORD-1136,North,Punjab,Retail Store,Electronics,Wireless Mouse,7,874,390,UPI
+2025-10-31,ORD-1137,East,Bihar,Retail Store,Office Supplies,Notebook Pack,1,299,127,Cash
+2025-11-07,ORD-1138,North,Delhi,Online,Electronics,Headphones,12,2524,1344,Credit Card
+2025-11-14,ORD-1139,South,Telangana,Distributor,Office Supplies,Printer Paper,5,499,245,Net Banking
+2025-11-21,ORD-1140,West,Gujarat,Retail Store,Furniture,Office Chair,16,5574,3462,Debit Card
+2025-12-01,ORD-1141,South,Karnataka,Online,Accessories,USB Hub,10,899,434,UPI
+2025-12-08,ORD-1142,East,Odisha,Distributor,Furniture,Bookshelf,3,3324,1980,Cash
+2025-12-15,ORD-1143,North,Haryana,Retail Store,Electronics,Keyboard,14,1349,662,Credit Card
+2025-12-22,ORD-1144,East,West Bengal,Online,Office Supplies,Pen Set,7,274,94,Net Banking

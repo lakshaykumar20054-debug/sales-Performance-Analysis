@@ -1,5 +1,6 @@
 import csv
 import subprocess
+import sqlite3
 import sys
 import unittest
 from datetime import datetime
@@ -103,6 +104,47 @@ class DashboardWorkbookTests(unittest.TestCase):
         self.assertEqual(sheet["A2"].value, '=TEXT(DATE(2025,1,1),"mmm")')
         self.assertEqual(sheet["F2"].value, "North")
         self.assertEqual(sheet["J2"].value, "Electronics")
+
+
+
+class SqlAnalysisTests(unittest.TestCase):
+    def test_sql_script_executes_against_source_dataset(self):
+        connection = sqlite3.connect(":memory:")
+        try:
+            connection.execute("""
+                CREATE TABLE sales_data (
+                    Order_Date TEXT, Order_ID TEXT, Region TEXT, State TEXT,
+                    Sales_Channel TEXT, Category TEXT, Product TEXT,
+                    Units_Sold INTEGER, Unit_Price REAL, Unit_Cost REAL,
+                    Payment_Mode TEXT
+                )
+            """)
+            with CSV_PATH.open(newline="", encoding="utf-8") as handle:
+                reader = csv.DictReader(handle)
+                connection.executemany(
+                    """
+                    INSERT INTO sales_data VALUES (
+                        :Order_Date, :Order_ID, :Region, :State, :Sales_Channel,
+                        :Category, :Product, :Units_Sold, :Unit_Price,
+                        :Unit_Cost, :Payment_Mode
+                    )
+                    """,
+                    list(reader),
+                )
+            script = (BASE / "sql" / "sales_analysis.sql").read_text(encoding="utf-8")
+            connection.executescript(script)
+            result = connection.execute("""
+                SELECT COUNT(*), SUM(Units_Sold),
+                       SUM(Units_Sold * Unit_Price),
+                       SUM(Units_Sold * (Unit_Price - Unit_Cost))
+                FROM sales_data
+            """).fetchone()
+            self.assertEqual(result[0], 144)
+            self.assertEqual(result[1], 1224)
+            self.assertAlmostEqual(result[2], 2906826.0, places=2)
+            self.assertAlmostEqual(result[3], 1245783.0, places=2)
+        finally:
+            connection.close()
 
 
 if __name__ == "__main__":

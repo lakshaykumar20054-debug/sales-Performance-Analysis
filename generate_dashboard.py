@@ -214,9 +214,12 @@ monthly.title = "Monthly Revenue vs Profit"
 monthly.style = 13
 monthly.height = 8.4
 monthly.width = 18.2
-monthly.legend.position = "b"
+monthly.legend.position = "t"
 monthly.y_axis.title = "Amount (INR)"
 monthly.x_axis.title = "Month"
+monthly.x_axis.tickLblPos = "low"
+monthly.x_axis.tickLblSkip = 1
+monthly.y_axis.tickLblPos = "nextTo"
 monthly.add_data(Reference(analysis, min_col=2, max_col=3, min_row=1, max_row=13), titles_from_data=True)
 monthly.set_categories(Reference(analysis, min_col=1, min_row=2, max_row=13))
 monthly.display_blanks = "zero"
@@ -232,6 +235,10 @@ region.height = 8.4
 region.width = 18.2
 region.legend = None
 region.x_axis.title = "Revenue (INR)"
+region.y_axis.tickLblPos = "low"
+region.y_axis.tickLblSkip = 1
+region.dLbls = DataLabelList()
+region.dLbls.showVal = True
 region.add_data(Reference(analysis, min_col=7, min_row=1, max_row=5), titles_from_data=True)
 region.set_categories(Reference(analysis, min_col=6, min_row=2, max_row=5))
 dashboard.add_chart(region, "K10")
@@ -245,6 +252,10 @@ category.height = 8.4
 category.width = 18.2
 category.legend = None
 category.y_axis.title = "Revenue (INR)"
+category.x_axis.tickLblPos = "low"
+category.x_axis.tickLblSkip = 1
+category.dLbls = DataLabelList()
+category.dLbls.showVal = True
 category.add_data(Reference(analysis, min_col=11, min_row=1, max_row=5), titles_from_data=True)
 category.set_categories(Reference(analysis, min_col=10, min_row=2, max_row=5))
 dashboard.add_chart(category, "A29")
@@ -258,6 +269,10 @@ profit_region.height = 8.4
 profit_region.width = 18.2
 profit_region.legend = None
 profit_region.x_axis.title = "Profit (INR)"
+profit_region.y_axis.tickLblPos = "low"
+profit_region.y_axis.tickLblSkip = 1
+profit_region.dLbls = DataLabelList()
+profit_region.dLbls.showVal = True
 profit_region.add_data(Reference(analysis, min_col=8, min_row=1, max_row=5), titles_from_data=True)
 profit_region.set_categories(Reference(analysis, min_col=6, min_row=2, max_row=5))
 dashboard.add_chart(profit_region, "K29")

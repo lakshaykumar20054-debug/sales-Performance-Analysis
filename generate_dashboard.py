@@ -127,24 +127,38 @@ dashboard.sheet_properties.tabColor = TEAL
 sales.sheet_properties.tabColor = "64748B"
 analysis.sheet_properties.tabColor = "8AA64F"
 
-# Premium title area
-dashboard.merge_cells("A1:O2")
-title = dashboard["A1"]
-title.value = "SALES PERFORMANCE DASHBOARD"
-title.fill = PatternFill("solid", fgColor=NAVY_DARK)
-title.font = Font(name="Aptos Display", size=23, bold=True, color=WHITE)
-title.alignment = Alignment(horizontal="left", vertical="center", indent=1)
-dashboard.merge_cells("A3:O3")
-subtitle = dashboard["A3"]
-subtitle.value = "EXECUTIVE OVERVIEW  |  FY 2025  |  FICTIONAL RETAIL DATASET"
-subtitle.fill = PatternFill("solid", fgColor=NAVY)
-subtitle.font = Font(name="Aptos", size=9, bold=True, color="B8D7E0")
-subtitle.alignment = Alignment(horizontal="left", vertical="center", indent=2)
-dashboard.row_dimensions[1].height = 25
-dashboard.row_dimensions[2].height = 18
+# Full-sheet executive dashboard: consistent 19-column grid, large KPI cards and
+# four balanced charts. The data and calculation logic above remain unchanged.
+dashboard.sheet_view.showGridLines = False
+dashboard.sheet_view.zoomScale = 75
+dashboard.sheet_properties.tabColor = TEAL
+sales.sheet_properties.tabColor = "64748B"
+analysis.sheet_properties.tabColor = "8AA64F"
+
+for col in range(1, 20):
+    dashboard.column_dimensions[get_column_letter(col)].width = 12.8
+for row in range(1, 51):
+    dashboard.row_dimensions[row].height = 22
+for row in range(1, 3):
+    dashboard.row_dimensions[row].height = 27
 dashboard.row_dimensions[3].height = 24
 
-# Five consistently sized KPI cards. Keep the first value in A5 for validation.
+# Canvas background and title band
+for row in dashboard.iter_rows(min_row=1, max_row=50, min_col=1, max_col=19):
+    for cell in row:
+        cell.fill = PatternFill("solid", fgColor="F3F6FA")
+dashboard.merge_cells("A1:S2")
+dashboard["A1"] = "SALES PERFORMANCE DASHBOARD"
+dashboard["A1"].fill = PatternFill("solid", fgColor=NAVY_DARK)
+dashboard["A1"].font = Font(name="Aptos Display", size=24, bold=True, color=WHITE)
+dashboard["A1"].alignment = Alignment(horizontal="left", vertical="center", indent=1)
+dashboard.merge_cells("A3:S3")
+dashboard["A3"] = "EXECUTIVE OVERVIEW     |     FY 2025     |     RETAIL SALES PERFORMANCE"
+dashboard["A3"].fill = PatternFill("solid", fgColor=NAVY)
+dashboard["A3"].font = Font(name="Aptos", size=10, bold=True, color="C6D8E5")
+dashboard["A3"].alignment = Alignment(horizontal="left", vertical="center", indent=2)
+
+# KPI cards: equal width, clear label/value hierarchy and whitespace gutters.
 kpis = [
     ("TOTAL REVENUE", f"=SUM('Sales Data'!K2:K{last_row})", '₹#,##0'),
     ("TOTAL PROFIT", f"=SUM('Sales Data'!M2:M{last_row})", '₹#,##0'),
@@ -152,40 +166,38 @@ kpis = [
     ("UNITS SOLD", f"=SUM('Sales Data'!H2:H{last_row})", '#,##0'),
     ("PROFIT MARGIN", f"=IFERROR(SUM('Sales Data'!M2:M{last_row})/SUM('Sales Data'!K2:K{last_row}),0)", '0.0%')
 ]
-starts = [1, 4, 7, 10, 13]
+starts = [1, 5, 9, 13, 17]
 for (label, formula, number_format), start_col in zip(kpis, starts):
     end_col = start_col + 2
-    dashboard.merge_cells(start_row=4, start_column=start_col, end_row=4, end_column=end_col)
-    dashboard.merge_cells(start_row=5, start_column=start_col, end_row=6, end_column=end_col)
-    label_cell = dashboard.cell(4, start_col, label)
+    dashboard.merge_cells(start_row=5, start_column=start_col, end_row=5, end_column=end_col)
+    dashboard.merge_cells(start_row=6, start_column=start_col, end_row=7, end_column=end_col)
+    label_cell = dashboard.cell(5, start_col, label)
     label_cell.fill = PatternFill("solid", fgColor=TEAL_DARK)
     label_cell.font = Font(name="Aptos", size=9, bold=True, color=WHITE)
     label_cell.alignment = Alignment(horizontal="center", vertical="center")
-    value_cell = dashboard.cell(5, start_col, formula)
-    value_cell.fill = PatternFill("solid", fgColor=PALE)
-    value_cell.font = Font(name="Aptos Display", size=19, bold=True, color=NAVY)
+    value_cell = dashboard.cell(6, start_col, formula)
+    value_cell.fill = PatternFill("solid", fgColor=WHITE)
+    value_cell.font = Font(name="Aptos Display", size=20, bold=True, color=NAVY)
     value_cell.alignment = Alignment(horizontal="center", vertical="center")
     value_cell.number_format = number_format
-    for row in range(4, 7):
-        for col in range(start_col, end_col + 1):
-            dashboard.cell(row, col).border = Border(
-                left=Side(style="thin", color=WHITE),
-                right=Side(style="thin", color=WHITE),
-                top=Side(style="thin", color=WHITE),
-                bottom=Side(style="thin", color=WHITE)
+    for rr in range(5, 8):
+        for cc in range(start_col, end_col + 1):
+            dashboard.cell(rr, cc).border = Border(
+                left=Side(style="medium", color="F3F6FA"),
+                right=Side(style="medium", color="F3F6FA"),
+                top=Side(style="medium", color="F3F6FA"),
+                bottom=Side(style="medium", color="F3F6FA")
             )
-dashboard.row_dimensions[4].height = 23
 dashboard.row_dimensions[5].height = 25
-dashboard.row_dimensions[6].height = 18
-for col in range(1, 16):
-    dashboard.column_dimensions[get_column_letter(col)].width = 12.5
+dashboard.row_dimensions[6].height = 29
+dashboard.row_dimensions[7].height = 18
 
-# Section headings
+# Section headers above each chart zone
 for cell_range, label in [
-    ("A8:G8", "MONTHLY PERFORMANCE"),
-    ("I8:O8", "REGIONAL PERFORMANCE"),
-    ("A26:G26", "CATEGORY PERFORMANCE"),
-    ("I26:O26", "PROJECT NOTES & SCOPE")
+    ("A9:I9", "01  |  MONTHLY SALES TREND"),
+    ("K9:S9", "02  |  REGIONAL PERFORMANCE"),
+    ("A28:I28", "03  |  CATEGORY CONTRIBUTION"),
+    ("K28:S28", "04  |  PROFIT BY REGION")
 ]:
     dashboard.merge_cells(cell_range)
     cell = dashboard[cell_range.split(":")[0]]
@@ -193,15 +205,15 @@ for cell_range, label in [
     cell.fill = PatternFill("solid", fgColor=NAVY)
     cell.font = Font(name="Aptos", size=10, bold=True, color=WHITE)
     cell.alignment = Alignment(horizontal="left", vertical="center", indent=1)
-dashboard.row_dimensions[8].height = 24
-dashboard.row_dimensions[26].height = 24
+for rr in (9, 28):
+    dashboard.row_dimensions[rr].height = 25
 
-# Charts use consistent sizing, restrained colors and clean legends.
+# Chart 1: monthly revenue and profit
 monthly = LineChart()
-monthly.title = "Revenue and Profit by Month"
+monthly.title = "Monthly Revenue vs Profit"
 monthly.style = 13
-monthly.height = 8.2
-monthly.width = 16.8
+monthly.height = 8.4
+monthly.width = 18.2
 monthly.legend.position = "b"
 monthly.y_axis.title = "Amount (INR)"
 monthly.x_axis.title = "Month"
@@ -209,67 +221,63 @@ monthly.add_data(Reference(analysis, min_col=2, max_col=3, min_row=1, max_row=13
 monthly.set_categories(Reference(analysis, min_col=1, min_row=2, max_row=13))
 monthly.display_blanks = "zero"
 monthly.smooth = False
-dashboard.add_chart(monthly, "A9")
+dashboard.add_chart(monthly, "A10")
 
+# Chart 2: regional revenue
 region = BarChart()
 region.type = "bar"
 region.style = 13
 region.title = "Revenue by Region"
-region.height = 8.2
-region.width = 16.8
+region.height = 8.4
+region.width = 18.2
 region.legend = None
 region.x_axis.title = "Revenue (INR)"
 region.add_data(Reference(analysis, min_col=7, min_row=1, max_row=5), titles_from_data=True)
 region.set_categories(Reference(analysis, min_col=6, min_row=2, max_row=5))
-dashboard.add_chart(region, "I9")
+dashboard.add_chart(region, "K10")
 
+# Chart 3: category revenue
 category = BarChart()
 category.type = "col"
 category.style = 13
 category.title = "Revenue by Product Category"
-category.height = 8.2
-category.width = 16.8
+category.height = 8.4
+category.width = 18.2
 category.legend = None
 category.y_axis.title = "Revenue (INR)"
 category.add_data(Reference(analysis, min_col=11, min_row=1, max_row=5), titles_from_data=True)
 category.set_categories(Reference(analysis, min_col=10, min_row=2, max_row=5))
-dashboard.add_chart(category, "A27")
+dashboard.add_chart(category, "A29")
 
-# Scope and reading guide
-dashboard.merge_cells("I27:O27")
-dashboard["I27"] = "PROJECT SCOPE"
-dashboard["I27"].font = Font(name="Aptos", size=10, bold=True, color=TEAL_DARK)
-dashboard["I27"].alignment = Alignment(vertical="center")
-notes = [
-    ("DATASET", "144 fictional sales orders | FY 2025"),
-    ("COVERAGE", "Monthly, regional and category performance"),
-    ("METRICS", "Revenue, cost, profit, orders and units"),
-    ("TOOLS", "Excel dashboard, Python automation and SQL"),
-    ("IMPORTANT", "Illustrative data only; not actual company results.")
-]
-for idx, (heading, detail) in enumerate(notes, 28):
-    dashboard.merge_cells(start_row=idx, start_column=9, end_row=idx, end_column=10)
-    dashboard.merge_cells(start_row=idx, start_column=11, end_row=idx, end_column=15)
-    left = dashboard.cell(idx, 9, heading)
-    left.fill = PatternFill("solid", fgColor=PALE_BLUE)
-    left.font = Font(name="Aptos", size=9, bold=True, color=NAVY)
-    left.alignment = Alignment(vertical="center", indent=1)
-    right = dashboard.cell(idx, 11, detail)
-    right.fill = PatternFill("solid", fgColor="F5F8FA")
-    right.font = Font(name="Aptos", size=9, color=INK)
-    right.alignment = Alignment(vertical="center", wrap_text=True, indent=1)
-    dashboard.row_dimensions[idx].height = 31
-    for col in range(9, 16):
-        dashboard.cell(idx, col).border = Border(bottom=Side(style="hair", color=BORDER))
+# Chart 4: regional profit, using the existing Analysis summary
+profit_region = BarChart()
+profit_region.type = "bar"
+profit_region.style = 13
+profit_region.title = "Profit by Region"
+profit_region.height = 8.4
+profit_region.width = 18.2
+profit_region.legend = None
+profit_region.x_axis.title = "Profit (INR)"
+profit_region.add_data(Reference(analysis, min_col=8, min_row=1, max_row=5), titles_from_data=True)
+profit_region.set_categories(Reference(analysis, min_col=6, min_row=2, max_row=5))
+dashboard.add_chart(profit_region, "K29")
 
-dashboard.freeze_panes = "A4"
+# Footer: scope and honest sample-data disclosure
+dashboard.merge_cells("A48:S48")
+dashboard["A48"] = "DATA NOTE  |  144 fictional sample orders from FY 2025  |  Illustrative portfolio project — not actual company performance"
+dashboard["A48"].fill = PatternFill("solid", fgColor=NAVY_DARK)
+dashboard["A48"].font = Font(name="Aptos", size=9, color="D7E5EE", italic=True)
+dashboard["A48"].alignment = Alignment(horizontal="center", vertical="center")
+dashboard.row_dimensions[48].height = 27
+
+dashboard.freeze_panes = "A5"
 dashboard.sheet_properties.pageSetUpPr.fitToPage = True
 dashboard.page_setup.orientation = "landscape"
 dashboard.page_setup.paperSize = dashboard.PAPERSIZE_A3
 dashboard.page_setup.fitToWidth = 1
 dashboard.page_setup.fitToHeight = 1
-dashboard.page_margins = PageMargins(left=0.25, right=0.25, top=0.4, bottom=0.4, header=0.15, footer=0.15)
-dashboard.print_area = "A1:O44"
+dashboard.page_margins = PageMargins(left=0.2, right=0.2, top=0.25, bottom=0.25, header=0.1, footer=0.1)
+dashboard.print_area = "A1:S48"
 dashboard.sheet_view.selection[0].activeCell = "A1"
 dashboard.sheet_view.selection[0].sqref = "A1"
 

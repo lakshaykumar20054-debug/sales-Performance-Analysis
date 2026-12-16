@@ -169,18 +169,18 @@ kpis = [
 starts = [1, 5, 9, 13, 17]
 for (label, formula, number_format), start_col in zip(kpis, starts):
     end_col = start_col + 2
-    dashboard.merge_cells(start_row=5, start_column=start_col, end_row=5, end_column=end_col)
-    dashboard.merge_cells(start_row=6, start_column=start_col, end_row=7, end_column=end_col)
-    label_cell = dashboard.cell(5, start_col, label)
+    dashboard.merge_cells(start_row=4, start_column=start_col, end_row=4, end_column=end_col)
+    dashboard.merge_cells(start_row=5, start_column=start_col, end_row=6, end_column=end_col)
+    label_cell = dashboard.cell(4, start_col, label)
     label_cell.fill = PatternFill("solid", fgColor=TEAL_DARK)
     label_cell.font = Font(name="Aptos", size=9, bold=True, color=WHITE)
     label_cell.alignment = Alignment(horizontal="center", vertical="center")
-    value_cell = dashboard.cell(6, start_col, formula)
+    value_cell = dashboard.cell(5, start_col, formula)
     value_cell.fill = PatternFill("solid", fgColor=WHITE)
     value_cell.font = Font(name="Aptos Display", size=20, bold=True, color=NAVY)
     value_cell.alignment = Alignment(horizontal="center", vertical="center")
     value_cell.number_format = number_format
-    for rr in range(5, 8):
+    for rr in range(4, 7):
         for cc in range(start_col, end_col + 1):
             dashboard.cell(rr, cc).border = Border(
                 left=Side(style="medium", color="F3F6FA"),

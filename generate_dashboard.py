@@ -130,7 +130,7 @@ analysis.sheet_properties.tabColor = "8AA64F"
 # Premium title area
 dashboard.merge_cells("A1:O2")
 title = dashboard["A1"]
-title.value = "SALES PERFORMANCE"
+title.value = "SALES PERFORMANCE DASHBOARD"
 title.fill = PatternFill("solid", fgColor=NAVY_DARK)
 title.font = Font(name="Aptos Display", size=23, bold=True, color=WHITE)
 title.alignment = Alignment(horizontal="left", vertical="center", indent=1)

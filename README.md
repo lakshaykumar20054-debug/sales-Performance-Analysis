@@ -82,8 +82,9 @@ The script includes overall KPIs, monthly trends, region/category/product perfor
 GitHub Actions runs on relevant pushes and pull requests. It:
 1. Compiles the Python files.
 2. Validates the source schema, record count, unique order IDs, dates, numeric fields and category/region values.
-3. Generates the Excel workbook and checks its sheets, formulas, table and charts.
-4. Commits the generated workbook to the main branch after a successful main-branch run.
+3. Executes the SQLite analysis script against an in-memory copy of the source dataset and checks the headline totals.
+4. Generates the Excel workbook and checks its sheets, formulas, table and charts.
+5. Commits the generated workbook to the main branch after a successful main-branch run.
 
 See the **Actions** tab for the latest run and its result.
 
